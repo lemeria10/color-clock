@@ -21,3 +21,5 @@ bash
 node -v
 npm -v
 
+<img width="973" height="528" alt="Screenshot 2026-01-13 200049" src="https://github.com/user-attachments/assets/cbcb35ef-34e8-4902-aa21-f325e8f4f70e" />
+
